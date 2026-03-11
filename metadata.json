@@ -1,0 +1,5 @@
+{
+  "name": "Mr. Magnific Unisex Salon",
+  "description": "Premium luxury unisex salon in Yelahanka, Bengaluru offering professional grooming and beauty services.",
+  "requestFramePermissions": ["geolocation"]
+}
